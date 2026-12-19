@@ -1,0 +1,1 @@
+{"description":"DAO governance suite: checkpointed voting token with delegation, Governor (propose/vote/quorum), Timelock execution, and a governance-only Treasury, Solidity ^0.8.20","devDependencies":{"ethers":"^6.13.0","ganache":"^7.9.2","solc":"0.8.20"},"name":"dao-governance-suite","private":true,"scripts":{"test":"node test/run-tests.js"},"version":"1.0.0"}
